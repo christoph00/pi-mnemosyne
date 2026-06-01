@@ -1,0 +1,38 @@
+{
+  "name": "pi-mnemosyne",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Pi extension for persistent memory using Mnemosyne — CLI or HTTP API mode. Stores facts, preferences, and decisions with hybrid search (BM25 + vector).",
+  "author": "gandazgul, christoph00",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/christoph00/mnemosyne.git",
+    "directory": "pi-mnemosyne"
+  },
+  "keywords": [
+    "pi-package",
+    "mnemosyne",
+    "memory",
+    "local",
+    "offline",
+    "semantic-search",
+    "ai",
+    "coding-agent"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "files": [
+    "index.ts",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": ">=0.53.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2"
+  }
+}
